@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicios Parte 1</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <nav>
+        <h1>Ejercicios de JavaScript</h1>
+        <a href="index.html" class="active">Parte A (Embebidos)</a> | 
+        <a href="ejercicios.html">Parte B (Externos)</a>
+    </nav>
+
+    <main>
+        <h2>A. Ejercicios con JS Embebido</h2>
+        
+        <div class="card">
+            <h3>1. Suma (15+8)</h3>
+            <p id="res1"></p>
+            <script>document.getElementById("res1").innerText = "Resultado: " + (15 + 8);</script>
+        </div>
+
+        <div class="card">
+            <h3>2. Par o Impar (12)</h3>
+            <p id="res2"></p>
+            <script>
+                let n = 12;
+                document.getElementById("res2").innerText = "El N° 12 es: " + (n % 2 === 0 ? "Par" : "Impar");
+            </script>
+        </div>
+
+        <div class="card">
+            <h3>3. Promedio (14, 16, 18)</h3>
+            <p id="res3"></p>
+            <script>document.getElementById("res3").innerText = "Promedio: " + ((14+16+18)/3);</script>
+        </div>
+
+        <div class="card">
+            <h3>4. Edad (20)</h3>
+            <p id="res4"></p>
+            <script>
+                let e = 20;
+                document.getElementById("res4").innerText = "Resultado: " + (e >= 18 ? "Mayor de edad" : "Menor de edad");
+            </script>
+        </div>
+    </main>
+</body>
+</html>
